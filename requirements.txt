@@ -1,0 +1,7 @@
+streamlit
+yfinance
+pandas
+scikit-learn
+streamlit-autorefresh
+tensorflow>=2.10
+websocket-client
